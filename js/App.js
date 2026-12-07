@@ -4,7 +4,7 @@ class AppState {
     constructor() {
         this.currentKey = null;
         this.polyhedron = null;
-        this.foldPercentage = 0.0;
+        this.foldPercentage = 100.0;
         this.isPlaying = false;
         this.animationDirection = 1; 
 
@@ -26,7 +26,7 @@ class AppState {
 
         this.bindGlobalListeners();
         // Canvas starts empty — user picks a solid or builds from palette
-        this.updateFold(0.0);
+        this.updateFold(100.0);
         this.layoutManager.draw();
         this.startApplicationLoop();
     }
@@ -209,7 +209,7 @@ class AppState {
 
         this.layoutManager.initializeLayout(this.polyhedron);
         this.update3DViewer();
-        this.updateFold(0.0);
+        this.updateFold(100.0);
     }
 
     updateFold(val) {
